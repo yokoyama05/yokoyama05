@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![Rating](https://badgen.org/img/atcoder/takashiyokoyama/rating/algorithm?style=plastic)](https://atcoder.jp/users/takashiyokoyama?contestType=algo)
 <!--
 **yokoyama05/yokoyama05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
